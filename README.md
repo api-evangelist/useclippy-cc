@@ -1,4 +1,4 @@
-# useclippy-cc
+# Clippy
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,115 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-useclippy-cc is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://useclippy.cc/
+Clippy provides a cross‑device clipboard sharing service that lets users copy text, links, images and files on one screen and instantly access them on another. The web app offers room‑based collaboration without requiring sign‑up, supporting real‑time syncing, file uploads up to 10 MB, and optional password protection for private rooms. It targets individuals and teams needing seamless transfer of snippets across multiple devices.
+
+**Areas:** Clipboard · Collaboration · Real-time · FileSharing · Productivity
+
+## Clippy on APIs.io
+
+Everything profiled for Clippy is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/useclippy-cc/](https://apis.io/providers/useclippy-cc/)** — or go straight to one of the APIs or properties below.
+
+### APIs (3)
+
+- [Clippy Items API](https://apis.io/apis/useclippy-cc/useclippy-cc-items-api/) — Read, post, edit, delete clipboard items
+- [Clippy Media API](https://apis.io/apis/useclippy-cc/useclippy-cc-media-api/) — Image streaming
+- [Clippy Rooms API](https://apis.io/apis/useclippy-cc/useclippy-cc-rooms-api/) — Create rooms, probe status, set/remove passwords
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Clippy Agentic Access](https://apis.io/agentic-access/useclippy-cc/useclippy-cc-agentic-access/)
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [Item](https://apis.io/schemas/useclippy-cc/useclippy-cc-item/)
+- [ItemListResponse](https://apis.io/schemas/useclippy-cc/useclippy-cc-item-list-response/)
+- [OkResponse](https://apis.io/schemas/useclippy-cc/useclippy-cc-ok-response/)
+- [RoomCreated](https://apis.io/schemas/useclippy-cc/useclippy-cc-room-created/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Useclippy Cc Context](https://apis.io/jsonld/useclippy-cc/useclippy-cc-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Clippy API Rules](https://apis.io/rules/useclippy-cc/useclippy-cc-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Clippy Domain Security](https://apis.io/security/useclippy-cc/useclippy-cc-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://useclippy.cc/)
+
+## API Evangelist rating
+
+**Kin Score 28.7** — thin · rubric 0.27.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 65.0 |
+| Contract quality | 53.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 0.0 |
+
+**Agent readiness 26.4** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/useclippy-cc/](https://apis.io/providers/useclippy-cc/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Clippy: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/useclippy-cc/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
